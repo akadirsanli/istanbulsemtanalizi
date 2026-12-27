@@ -1,1 +1,1 @@
-https://sardaukarrr.github.io/istanbulsemtanalizi/ 
+https://akadirsanli.github.io/istanbulsemtanalizi/ 
