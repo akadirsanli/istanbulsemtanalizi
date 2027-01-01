@@ -26,6 +26,18 @@ function cizgi(el, seri, { b = '', h = 170 } = {}) {
       <text class="guclu" x="${X(seri.at(-1).y) + 9}" y="${Y(seri.at(-1).v) + 5}">${nf(seri.at(-1).v)}</text></svg>`;
   });
 }
+/* Nüfus piramidi: erkek solda, kadın sağda */
+function piramit(el, P) {
+  const gr = VERI.piramit.gr, N = topla(P.e, x => x) + topla(P.k, x => x), mx = Math.max(...P.e, ...P.k) / N * 100;
+  ciz(el, w => {
+    const s = 19, h = gr.length * s + 46, o = w / 2, yr = o - 30, X = v => v / mx * (yr - 4);
+    el.innerHTML = `<svg viewBox="0 0 ${w} ${h}" height="${h}" role="img" aria-label="Yaş piramidi: ${esc(gr.map((g, i) => `${g}: erkek ${nf(P.e[i])}, kadın ${nf(P.k[i])}`).join('; '))}"><text class="guclu" x="${o - 34}" y="13" text-anchor="end">Erkek</text><text class="guclu" x="${o + 34}" y="13">Kadın</text>
+      ${gr.map((g, i) => { const y = 22 + (gr.length - 1 - i) * s, a = X(P.e[i] / N * 100), b = X(P.k[i] / N * 100); return `<g data-ip="<b>${g.replace('-', '–')} yaş</b>Erkek ${nf(P.e[i])}<br>Kadın ${nf(P.k[i])}<br>Nüfusun ${yuzde((P.e[i] + P.k[i]) / N * 100, 1)} kadarı"><rect x="0" y="${y}" width="${w}" height="${s}" fill="transparent"/><rect x="${o - 30 - a}" y="${y + 2}" width="${a}" height="${s - 4}" rx="2" fill="var(--kobalt)"/><rect x="${o + 30}" y="${y + 2}" width="${b}" height="${s - 4}" rx="2" fill="var(--mercan)"/><text x="${o}" y="${y + 14}" text-anchor="middle">${g.replace('-', '–')}</text></g>`; }).join('')}
+      ${[mx > 4 ? 4 : 2].map(t => `<text x="${o - 30 - X(t)}" y="${h - 6}" text-anchor="middle">%${t}</text><text x="${o + 30 + X(t)}" y="${h - 6}" text-anchor="middle">%${t}</text>`).join('')}</svg>`;
+  });
+}
+const HANET = [['h_tek', 'Tek kişi'], ['h_cift', 'Yalnızca eşler'], ['h_cocuklu', 'Eşler ve çocuklar'], ['h_tekebeveyn', 'Tek ebeveyn'], ['h_genis', 'Geniş aile'], ['h_diger', 'Diğer']];
+const haneTip = i => `<div class="cubuk">${HANET.map(([k, a]) => `<span>${a}</span><i style="width:${i[k] / 55 * 100}%"></i><b>${yuzde(i[k], 1)}</b>`).join('')}</div>`;
 /* Yatay çubuklar: [{ad, alt, v, url}] */
 function cubuklar(veri, f, { mx } = {}) { mx ??= Math.max(...veri.map(d => Math.abs(d.v))); return `<div class="cubuk">${veri.map(d => `<a href="${d.url}">${esc(d.ad)}${d.alt ? `<small>${esc(d.alt)}</small>` : ''}</a><i class="${d.v < 0 || d.eksi ? 'eksi' : ''}" style="width:${Math.max(.6, Math.abs(d.v) / mx * 100)}%"></i><b>${f(d.v)}</b>`).join('')}</div>`; }
 

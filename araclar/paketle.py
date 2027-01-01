@@ -58,6 +58,18 @@ g = X.assign(t=l).groupby("t").agg(yas=("ortanca_yas", "median"), yog=("yogunluk
 cep = g.yog.idxmin(); sira = [*g.drop(cep).sort_values("yas").index, cep]  # gençten yaşlıya, en sonda seyrek çeper
 D["tip"] = pd.Series([sira.index(t) for t in l], index=X.index)
 
+# --- TÜİK MEDAS ilçe verileri, 2025 ---------------------------------------------------------------
+YAS = pd.read_csv(KOK / "veri/tuik/ilce_yas_cinsiyet_2025.csv", encoding="utf-8-sig").set_index("ilce")
+HB = pd.read_csv(KOK / "veri/tuik/ilce_hane_buyuklugu.csv", encoding="utf-8-sig").set_index(["yil", "ilce"]).hane_buyuklugu
+HT = pd.read_csv(KOK / "veri/tuik/ilce_hane_tipleri_2025.csv", encoding="utf-8-sig").set_index("ilce")
+GR = [f"{a}-{a+4}" for a in range(0, 90, 5)] + ["90+"]
+piramit = {il: {c: [int(YAS.loc[il, f"{ad} ve {g}"]) for g in GR] for c, ad in (("e", "Erkek"), ("k", "Kadın"))} for il in YAS.index}
+def ortanca(il):  # beş yaşlık gruplardan doğrusal ara değerle
+    t = [a + b for a, b in zip(piramit[il]["e"], piramit[il]["k"])]; y, k = sum(t) / 2, 0
+    for i, v in enumerate(t):
+        if k + v >= y: return round(i * 5 + (y - k) / v * 5, 1)
+        k += v
+
 # --- ilçe tablosu ---------------------------------------------------------------------------------------
 OFIS = demo.get("ilce", {}); KI = konut.get("ilce", {}); BI = baglam.get("ilce", {})
 def al(d, *ks):
@@ -73,8 +85,8 @@ for il, x in D.groupby("ilce"):
     alan = float(x.alan_km2.sum()); n25 = al(o, "pop2025") or top("nufus"); n19 = top("n2019")
     w = x[x.hane.notna()]; h = {}
     h.update(ilce=il, yaka=x.yaka.iloc[0], mahalle=int((x.tur == "mahalle").sum()), alan_km2=round(alan, 1),
-        nufus=n25, nufus_yili=2025, n2018=top("n2018"), n2019=n19, n2020=al(o, "pop2020"), n2023=top("n2023"), n2024=al(o, "pop2024"), n2025=n25,
-        yogunluk=round(n25 / alan), buyume_19=round((n25 / n19 - 1) * 100, 1),
+        nufus=n25, nufus_yili=2025, **{f"n{y}": top(f"n{y}") for y in range(2015, 2024)}, n2024=al(o, "pop2024"), n2025=n25,
+        yogunluk=round(n25 / alan), buyume_10=round((n25 / top("n2015") - 1) * 100, 1), buyume_19=round((n25 / n19 - 1) * 100, 1),
         buyume_yil=round((n25 / o["pop2024"] - 1) * 100, 1) if al(o, "pop2024") else None,
         hane=round(w.nufus.sum() / (w.nufus / w.hane).sum(), 2))
     for k in "ortanca_yas egitim egitim_kadin universite konut_kira_5y konut_satis_5y yesil_kisi yesil_erisim rayli_erisim okul_devlet okul_ozel endeks rayli_km metrobus_km egitim_fark".split(): h[k] = wm(x, k)
@@ -89,8 +101,16 @@ for il, x in D.groupby("ilce"):
     t = kn.get("turetilmis", {})
     h["satis_m2"] = al(kn, "satis_m2") or t.get("satis_m2"); h["kira_m2"] = al(kn, "kira_m2") or t.get("kira_m2")
     h["satis_yillik"] = al(kn, "yillik_satis_pct") or t.get("yillik_satis_pct"); h["amortisman"] = kn.get("amortisman_yil")
-    for k, a in dict(erkek="male2025", kadin="female2025", yas0_14="share_0_14_2023", yas15_64="share_15_64_2023", yas65="share_65p_2023", dogum="births_2025",
+    P = piramit[il]; top2 = [a + b for a, b in zip(P["e"], P["k"])]; pay = lambda x: round(sum(x) / sum(top2) * 100, 1)
+    assert sum(top2) == n25, (il, sum(top2), n25)
+    T4 = HT.loc[il]; hs = T4["Tek Çekirdek Aileden Oluşan Hanehalkı"] + T4["Tek Kişilik Hanehalkı"] + T4["En Az Bir Çekirdek Aile Ve Diğer Kişilerden Oluşan Hanehalkı"] + T4["Çekirdek Aile Bulunmayan Birden Fazla Kişiden Oluşan Hanehalkı"]
+    hp = lambda k: round(T4[k] / hs * 100, 1)
+    h.update(erkek=sum(P["e"]), kadin=sum(P["k"]), yas0_14=pay(top2[:3]), yas15_64=pay(top2[3:13]), yas65=pay(top2[13:]), ortanca25=ortanca(il), hane25=float(HB[2025, il]), hane19=float(HB[2019, il]),
+        hane_sayisi=int(hs), h_tek=hp("Tek Kişilik Hanehalkı"), h_cift=hp("Sadece Eşlerden Oluşan Çekirdek Aile"), h_cocuklu=hp("Eşler Ve Çocuklardan Oluşan Çekirdek Aile"), h_tekebeveyn=hp("Tek Ebeveyn Ve Çocuklardan Oluşan Çekirdek Aile"), h_genis=hp("En Az Bir Çekirdek Aile Ve Diğer Kişilerden Oluşan Hanehalkı"), h_diger=hp("Çekirdek Aile Bulunmayan Birden Fazla Kişiden Oluşan Hanehalkı"))
+    h["cocuk"] = wm(x, "cocuk"); z = x[x.cocuk_2015.notna()]; h["cocuk_2015"] = round(float((z.cocuk_2015 * z.n2015).sum() / z.n2015.sum()), 1)
+    for k, a in dict(dogum="births_2025",
                      dogum_bin="births_per_1000_2025_derived", koken="top_origin_province_2025", koken_sayi="top_origin_count_2025", sege_tr="sege2022_rank_tr", sege_ist="sege2022_rank_istanbul").items(): h[k] = o.get(a)
+    h["ortanca_yas"], h["hane"] = h["ortanca25"], h["hane25"]  # ilçede resmî 2025 değeri, mahalle ortalaması değil
     R.append(h)
 I = pd.DataFrame(R); I.to_csv(KOK / "veri/ilceler.csv", index=False, encoding="utf-8-sig")
 # mahalle fiyatı yoksa bulucu için ilçe değeri kullanılır (arayüz bunu belirtir)
@@ -107,9 +127,9 @@ def tablo(df):
 ray = json.loads((HAM / "rayli.json").read_text(encoding="utf-8"))
 for h in ray["hatlar"]: h["c"] = [[round(x, 4), round(y, 4)] for x, y in h["c"]]
 json_ = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
-V = {"tarih": "2027-01-01", "mahalle": tablo(D.drop(columns=["uavt", "n2017", "d_hafif", "d_agiryarali"])), "ilce": tablo(I),
+V = {"tarih": "2027-01-01", "mahalle": tablo(D.drop(columns=["uavt", "d_hafif", "d_agiryarali"])), "ilce": tablo(I),
      "istanbul": {"demografi": demo.get("istanbul", {}), "konut": konut.get("istanbul", {})},
-     "baglam": BI, "raylihat": baglam.get("rayli", {}), "deprem": baglam.get("deprem", {}), "rayli": ray,
+     "piramit": {"gr": GR, "ilce": piramit}, "baglam": BI, "raylihat": baglam.get("rayli", {}), "deprem": baglam.get("deprem", {}), "rayli": ray,
      "kaynaklar": [{k: x.get(k) for k in ("id", "title", "url")} for x in baglam.get("sources", [])]}
 (KOK / "data/veri.js").write_text("window.VERI=" + json_(V) + ";\n", encoding="utf-8")
 

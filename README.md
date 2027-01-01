@@ -4,8 +4,8 @@
 
 **Site:** https://akadirsanli.github.io/istanbulsemtanalizi/
 
-- **Harita:** 23 gösterge, mahalle ve ilçe düzeyi, raylı sistem katmanı
-- **Demografi:** nüfus hareketi, yaş, hane, eğitim farkı, altı mahalle tipi
+- **Harita:** 25 gösterge, mahalle ve ilçe düzeyi, raylı sistem katmanı
+- **Demografi:** nüfus hareketi, yaş piramitleri, hane tipleri, eğitim farkı, altı mahalle tipi
 - **Mahalle bul:** sekiz ölçüte verdiğiniz ağırlıklarla sıralama
 - **Karşılaştır:** dört mahalle veya ilçe yan yana, paylaşılabilir bağlantı
 - **Profiller:** her mahalle ve ilçe için ayrı sayfa (`#/mahalle/40521`, `#/ilce/kadikoy`)
@@ -21,7 +21,7 @@ Derleme adımı yok; `index.html` doğrudan açılır. Harita altlığı için i
 |---|---|
 | `js/`, `css/` | arayüz |
 | `data/` | sitenin okuduğu paketler (`araclar/paketle.py` üretir) |
-| `veri/` | açık CSV'ler ve kaynaklı araştırma notları |
+| `veri/` | açık CSV'ler, TÜİK MEDAS dökümleri (`veri/tuik/`) ve kaynaklı araştırma notları |
 | `araclar/` | veri hattı |
 | `vendor/` | MapLibre GL JS 5, topojson-client, yazı tipleri |
 

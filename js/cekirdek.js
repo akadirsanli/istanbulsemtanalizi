@@ -18,12 +18,14 @@ const $ = (s, k = document) => k.querySelector(s), $$ = (s, k = document) => [..
 /* Göstergeler. yon: 1 yüksek iyi, -1 düşük iyi, 0 yargısız. rampa: mavi | mercan | yesil | iki (ıraksak) */
 const K = { adnks: 'TÜİK ADNKS', mi: 'Mahallem İstanbul (İÜ)', ibb: 'İBB–Kandilli 7,5 senaryosu', osm: 'OpenStreetMap', iett: 'İETT duraklar', end: 'Endeksa, Kasım 2026' };
 const GOS = [
-  { k: 'nufus', g: 'Nüfus', ad: 'Nüfus', b: 'kişi', f: v => nf(v), yon: 0, r: 'mavi', src: K.adnks, yil: '31.12.2025', ac: 'İkamet eden kişi sayısı. Eyüpsultan mahallelerinde 2025 dökümü bulunamadığı için 2024 (küçük köylerde 2023) değeri kullanılır.' },
+  { k: 'nufus', g: 'Nüfus', ad: 'Nüfus', b: 'kişi', f: v => nf(v), yon: 0, r: 'mavi', src: K.adnks, yil: '31.12.2025', ac: 'İkamet eden kişi sayısı.' },
   { k: 'yogunluk', g: 'Nüfus', ad: 'Nüfus yoğunluğu', b: 'kişi/km²', f: v => nf(v), yon: 0, r: 'mavi', src: K.adnks, yil: '2025', ac: 'Nüfus bölü mahalle yüzölçümü. Orman ve sanayi alanı geniş mahallelerde gerçek yerleşim yoğunluğu daha yüksektir.' },
+  { k: 'buyume_10', g: 'Nüfus', ad: 'Nüfus değişimi, 2015’ten bu yana', kisa: 'Değişim 2015–2025', b: '', f: v => isaret(v), yon: 0, r: 'iki', kes: [-20, -10, -3, 5, 20, 50], src: K.adnks, yil: '2015–2025', ac: '31.12.2015 nüfusuna göre yüzde değişim. 2015’te 200 kişiden küçük olan ve sınırı değişen mahalleler dışarıda.' },
   { k: 'buyume_19', g: 'Nüfus', ad: 'Nüfus değişimi, 2019’dan bu yana', kisa: 'Değişim 2019–2025', b: '', f: v => isaret(v), yon: 0, r: 'iki', kes: [-15, -8, -3, 3, 10, 25], src: K.adnks, yil: '2019–2025', ac: '31.12.2019 nüfusuna göre yüzde değişim. 2019’da 200 kişiden küçük olan ve sınırı değişen mahalleler dışarıda.' },
   { k: 'buyume_yil', g: 'Nüfus', ad: 'Nüfus değişimi, son bir yıl', kisa: 'Değişim 2024–2025', b: '', f: v => isaret(v), yon: 0, r: 'iki', kes: [-4, -2, -.5, .5, 2, 5], src: K.adnks, yil: '2024–2025', ac: '31.12.2024 ile 31.12.2025 arasındaki yüzde değişim.' },
-  { k: 'ortanca_yas', g: 'Yaş ve hane', ad: 'Ortanca yaş', b: 'yaş', f: v => nf(v, 1), yon: 0, r: 'mavi', src: K.mi, yil: '2024', ac: 'Nüfusun yarısının altında, yarısının üstünde kaldığı yaş.', ia: 'mahalle ortancalarının nüfus ağırlıklı ortalaması' },
-  { k: 'hane', g: 'Yaş ve hane', ad: 'Ortalama hane büyüklüğü', b: 'kişi', f: v => nf(v, 2), yon: 0, r: 'mavi', src: K.mi, yil: '2024', ac: 'Bir hanede yaşayan ortalama kişi sayısı. Yurt ve kışla bulunan mahallelerde yapay biçimde yükselir; bu yüzden kent geneli de TÜİK’in 3,09’luk 2025 ortalamasının biraz üstünde çıkar.' },
+  { k: 'cocuk', g: 'Yaş ve hane', ad: 'Çocuk payı, 0–17 yaş', b: '', f: v => yuzde(v, 1), yon: 0, r: 'mavi', src: K.adnks, yil: '31.12.2025', ac: '18 yaşından küçüklerin nüfus içindeki payı. TÜİK’in mahalle düzeyinde yayımladığı tek yaş kırılımıdır ve bütün mahalleleri kapsar.' },
+  { k: 'ortanca_yas', g: 'Yaş ve hane', ad: 'Ortanca yaş', b: 'yaş', f: v => nf(v, 1), yon: 0, r: 'mavi', src: K.mi, yil: '2024', ac: 'Nüfusun yarısının altında, yarısının üstünde kaldığı yaş.', ia: 'TÜİK 2025 yaş gruplarından hesaplanmış ortanca' },
+  { k: 'hane', g: 'Yaş ve hane', ad: 'Ortalama hane büyüklüğü', b: 'kişi', f: v => nf(v, 2), yon: 0, r: 'mavi', src: K.mi, yil: '2024', ac: 'Bir hanede yaşayan ortalama kişi sayısı. Yurt ve kışla bulunan mahallelerde yapay biçimde yükselir; ilçe ve İstanbul değerleri TÜİK’in 2025 ortalamasıdır, mahallelerinkinden yüzde 4 kadar düşük çıkar.', ia: 'TÜİK, 2025' },
   { k: 'universite', g: 'Eğitim', ad: 'Üniversite mezunu oranı', b: '', f: v => yuzde(v), yon: 1, r: 'mavi', src: K.mi, yil: '2024', ac: 'Ön lisans ve üstü mezunların mahalle nüfusuna oranı.' },
   { k: 'egitim', g: 'Eğitim', ad: 'Ortalama eğitim süresi', b: 'yıl', f: v => nf(v, 1), yon: 1, r: 'mavi', src: K.mi, yil: '2024', ac: 'Kişi başına tamamlanan ortalama eğitim yılı.' },
   { k: 'egitim_fark', g: 'Eğitim', ad: 'Kadınların eğitim açığı', b: 'yıl', f: v => nf(v, 2), yon: -1, r: 'mercan', src: K.mi, yil: '2024', ac: 'Tüm nüfusun ortalama eğitim süresi eksi kadınların ortalama eğitim süresi.' },
@@ -71,7 +73,7 @@ function istanbul(k) {
     d_agir_1000: () => (t('d_cokagir') + t('d_agir')) / N19 * 1e3, d_can_1000: () => t('d_can') / N19 * 1e3, d_barinma_1000: () => t('d_barinma') / N19 * 1e3,
     durak_km2: () => t('durak') / t('alan_km2'), canli_km2: () => (t('yeme') + t('kafe') + t('bar') + t('kultur')) / t('alan_km2'), gunluk_10bin: () => (t('eczane') + t('market')) / N * 1e4,
     yesil_alan: () => topla(ILC, i => i.yesil_alan * i.alan_km2) / t('alan_km2'), satis_m2: () => VERI.istanbul.konut.satis_m2?.deger, kira_m2: () => VERI.istanbul.konut.kira_m2?.deger,
-    hane: () => { const x = MAH.filter(m => m.hane && m.nufus); return topla(x, m => m.nufus) / topla(x, m => m.nufus / m.hane); } };
+    hane: () => VERI.istanbul.demografi.household_size_2025, ortanca_yas: () => VERI.istanbul.demografi.median_age_2025, buyume_10: () => (N / t('n2015') - 1) * 100 };
   return _ist[k] = ozel[k] ? ozel[k]() : agirlikli(MAH, k);
 }
 

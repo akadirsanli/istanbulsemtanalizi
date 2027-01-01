@@ -53,7 +53,7 @@ nav a:hover{color:#fff;background:rgb(255 255 255/.1)}nav a[aria-current]{color:
 .bant h1{font-size:clamp(34px,5vw,56px)}.bant h2{font-size:clamp(25px,3vw,36px);margin-bottom:10px}.bant h3{font-size:20px;margin-bottom:6px}.alinti{max-width:68ch!important;margin-inline:0}
 .bant>p.alinti,.bant>.alinti{margin-left:max(0px,calc((100% - 1240px)/2))}.bant .acik{color:var(--ikinci)}.koyu .acik{color:#d3dffb}
 .iz{font-size:15px;margin-bottom:10px!important}.iz a{color:inherit}
-.rakamlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 28px;margin-top:28px!important}.rakamlar div b{display:block;font:700 clamp(28px,3vw,38px)/1.1 Familjen,sans-serif}.rakamlar div span{font-size:15px;line-height:1.35;display:block}.koyu .rakamlar span{color:#d3dffb}
+.rakamlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:20px 24px;margin-top:28px!important}.rakamlar div b{display:block;font:700 clamp(26px,2.7vw,35px)/1.1 Familjen,sans-serif}.rakamlar div span{font-size:15px;line-height:1.35;display:block}.koyu .rakamlar span{color:#d3dffb}
 .iki{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 48px;align-items:start}.iki.genis{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
 .uc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
 .sekil{margin-top:18px}.sekil svg{display:block;width:100%;overflow:visible}.sekil figcaption,.kaynak{font-size:13.5px;color:var(--ikinci);margin-top:10px;line-height:1.45}

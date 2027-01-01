@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Ham kaynakları UAVT mahalle koduyla birleştirir -> veri/mahalleler.csv, ham/mahalle_geo.json, ham/rayli.json
 
-Kural: eksik değer boş kalır, tahminle doldurulmaz. Kaynakta yer tutucu olduğu anlaşılan
-değerler (SafeNode'da 0 ve tam 1000) yok sayılır; o mahallede en son gerçek yıl kullanılır.
+Kural: eksik değer boş kalır, tahminle doldurulmaz.
 """
 import collections, csv, json, math, re, statistics
 from pathlib import Path
@@ -35,14 +34,12 @@ def km2(g):
 def uzaklik(a, b):
     return math.hypot((a[0] - b[0]) * KX, (a[1] - b[1]) * KY)
 
-# --- 1) TÜİK ADNKS 2017-2019 (mahalle, UAVT kodlu) -------------------------------------------
-tuik, yil = {}, None
-for a, b, c in pd.read_excel(HAM / "tuik_2017_2019/tuik_data.xls", header=None).itertuples(index=False):
-    if pd.notna(a) and str(a).strip()[:4].isdigit():
-        yil = int(str(a).strip()[:4])
-    m = re.match(r"İstanbul\((.+?)/(.+?)/(.+)\)-(\d+)", str(b))
-    if m:
-        tuik.setdefault(int(m[4]), {"ilce": m[1], "ad": m[3]})[yil] = int(c)
+# --- 1) TÜİK ADNKS 2013-2025 (MEDAS, biruni.tuik.gov.tr; mahalle, UAVT kodlu) ------------------
+tuik = {}
+for r in csv.DictReader(open(KOK / "veri/tuik/mahalle_nufus_2013_2025.csv", encoding="utf-8-sig")):
+    t = tuik.setdefault(int(r["uavt"]), {})
+    t.update(ilce=r["ilce"], ad=r["ad"]); t[int(r["yil"])] = int(r["nufus"])
+    if r["nufus_18_ustu"]: t["y18", int(r["yil"])] = int(r["nufus_18_ustu"])
 
 # --- 2) İBB-KRDAE 7,5 senaryosu ----------------------------------------------------------------
 deprem = {}
@@ -60,13 +57,6 @@ for i, r in deprem.items():
 ua = oku("uavt_sinir/mahalle_sinir.json")["features"]
 ua_g = [make_valid(shape(f["geometry"])) for f in ua]
 ua_t = STRtree(ua_g)
-ua_2023 = {}
-for f in ua:
-    p = f["properties"]
-    v = str(p["2023 Nüfus"] or "").replace(".", "")
-    if p["MAH UAVT"] != "0" and v.isdigit():
-        ua_2023[int(p["MAH UAVT"])] = int(v)
-
 # 2019 listesinde olmayan yeni mahalleler (kod: Mahallem İstanbul)
 YENI = {("Esenler", "15 Temmuz"): 317396, ("Eyüpsultan", "5. Levent"): 116251}
 M = []
@@ -90,20 +80,6 @@ for f in oku("ist34.geojson")["features"]:
     M.append({"uavt": uid, "ilce": ilce, "ad": ad, "ham_ad": p["name"], "tur": tur, "g": g, "alan": km2(g)})
 by = {m["uavt"]: m for m in M if m["uavt"]}
 assert len(by) == sum(1 for m in M if m["uavt"]), "çift UAVT"
-
-# --- 5) ADNKS 2025 (SafeNode derlemesi) ---------------------------------------------------------
-p25 = {}
-for f in oku("safenode/data/mahalle_snas.json")["features"]:
-    p = f["properties"]
-    k = (ilce_sade(p["ilce"]), sade(p["mahalle"].replace("19.May", "19 MAYIS")))
-    i = ad2uavt.get(k) or {("sariyer", "sariyermerkez"): 40671}.get(k)
-    if i is None:
-        i = next((m["uavt"] for m in M if ilce_sade(m["ilce"]) == k[0] and sade(m["ham_ad"]) == k[1]), None)
-    if i is None and k == ("bagcilar", "evren"):
-        i = next(m["uavt"] for m in M if m["ilce"] == "Bağcılar" and m["ham_ad"] == "15 Temmuz")
-    if p["nufus_gercek"] not in (0, 1000):  # yer tutucular
-        assert i is not None, p
-        p25[i] = p["nufus_gercek"]
 
 # --- 6) OSM yerleri (TurkMaps, tüm il, 24.10.2026) ------------------------------------------------
 Y = oku("turkmaps/transit_data/places-istanbul.json")
@@ -164,7 +140,8 @@ for sinif, _, halkalar in L["p"]:
 yt = {c: STRtree(v) for c, v in yesil.items()}
 
 # --- birleştir -------------------------------------------------------------------------------------------
-SUTUN = ("id uavt ilce ad tur yaka alan_km2 x y n2017 n2018 n2019 n2023 n2024 n2025 nufus nufus_yili yogunluk buyume_19 buyume_yil "
+YILLAR = range(2015, 2026)
+SUTUN = ("id uavt ilce ad tur yaka alan_km2 x y " + " ".join(f"n{y}" for y in YILLAR) + " nufus nufus_yili yogunluk buyume_10 buyume_19 buyume_yil cocuk cocuk_2015 "
          "ortanca_yas hane egitim egitim_kadin universite konut_kira_5y konut_satis_5y yesil_kisi yesil_erisim rayli_erisim okul_devlet okul_ozel "
          "endeks kume " + " ".join("b%d" % i for i in range(11)) +
          " d_cokagir d_agir d_orta d_hafif d_can d_agiryarali d_barinma d_agir_1000 d_can_1000 d_barinma_1000 "
@@ -175,12 +152,13 @@ satir = []
 for i, m in enumerate(M):
     u, R, Q = m["uavt"], mahallem.get(m["uavt"], {}), deprem.get(m["uavt"])
     T = tuik.get(u, {})
-    n = {2017: T.get(2017), 2018: T.get(2018), 2019: T.get(2019), 2023: ua_2023.get(u), 2024: R.get("pop"), 2025: p25.get(u)}
-    if m["ad"] == "Finanskent":  # 2024'te Saray ve Yenişehir ile birleşti; önceki yıllar karşılaştırılamaz
-        n.update({2017: None, 2018: None, 2019: None, 2023: None})
-    yillar = [y for y in n if n[y]]
-    son = max(yillar) if yillar and m["tur"] == "mahalle" else None
+    n = {y: T.get(y) for y in YILLAR}
+    son = 2025 if n[2025] and m["tur"] == "mahalle" else None
     nuf = n[son] if son else None
+    def degisim(y, taban):  # yüzde değişim; küçük tabanlar dışarıda
+        return round((nuf / n[y] - 1) * 100, 1) if nuf and n[y] and n[y] >= taban else None
+    def cocuk(y):  # 0-17 yaş payı
+        return round((1 - T["y18", y] / n[y]) * 100, 1) if T.get(("y18", y)) and n.get(y) and n[y] >= 100 else None
     c = yerlesik[i]
     mk = (statistics.median(a for a, _ in c), statistics.median(b for _, b in c)) if len(c) >= 8 else None
     if mk is None or not m["g"].contains(Point(mk)):
@@ -192,8 +170,8 @@ for i, m in enumerate(M):
          "alan_km2": round(m["alan"], 3), "x": round(mk[0], 5), "y": round(mk[1], 5),
          **{f"n{y}": v for y, v in n.items()}, "nufus": nuf, "nufus_yili": son,
          "yogunluk": round(nuf / m["alan"]) if nuf else None,
-         "buyume_19": round((nuf / n[2019] - 1) * 100, 1) if nuf and n[2019] and n[2019] >= 200 and son >= 2024 else None,
-         "buyume_yil": round((n[2025] / n[2024] - 1) * 100, 1) if n[2025] and n[2024] else None,
+         "buyume_10": degisim(2015, 200), "buyume_19": degisim(2019, 200), "buyume_yil": degisim(2024, 200),
+         "cocuk": cocuk(2025), "cocuk_2015": cocuk(2015),
          "ortanca_yas": R.get("age"), "hane": R.get("hh"), "egitim": R.get("ed"), "egitim_kadin": R.get("edf"), "universite": R.get("uni"),
          "konut_kira_5y": R.get("rent") or None, "konut_satis_5y": R.get("sale") or None,
          "yesil_kisi": R.get("gpc"), "yesil_erisim": R.get("gac"), "rayli_erisim": R.get("rail"), "okul_devlet": R.get("sd"), "okul_ozel": R.get("so"),

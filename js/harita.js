@@ -2,7 +2,7 @@
 'use strict';
 const katman = n => topojson.feature(GEO, GEO.objects[n]);
 const GEOM = katman('m'), GEOI = katman('i');
-for (const f of GEOM.features) { const m = mahId.get(f.properties.id); f.id = m.id; f.properties = { id: m.id, tip: m.tip }; for (const g of GOS) if (m[g.k] != null && (m.nufus >= 200 || ['nufus', 'rayli_km', 'metrobus_km', 'yesil_alan', 'durak_km2'].includes(g.k))) f.properties[g.k] = m[g.k]; }
+for (const f of GEOM.features) { const m = mahId.get(f.properties.id); f.id = m.id; f.properties = { id: m.id, tip: m.tip }; for (const g of GOS) if (m[g.k] != null && (m.nufus >= 200 || ['nufus', 'cocuk', 'rayli_km', 'metrobus_km', 'yesil_alan', 'durak_km2'].includes(g.k))) f.properties[g.k] = m[g.k]; }
 GEOI.features.forEach((f, i) => { const il = ilcAd.get(f.properties.ilce); f.id = i + 1; f.properties = { ilce: il.ilce }; for (const g of GOS) if (il[g.k] != null) f.properties[g.k] = il[g.k]; });
 const H = { harita: null, g: 'ortanca_yas', duzey: 'mahalle', secili: null, hazir: false };
 const sinir = ozellikler => { let a = 180, b = 90, c = -180, d = -90; const gez = k => typeof k[0] === 'number' ? (a = Math.min(a, k[0]), c = Math.max(c, k[0]), b = Math.min(b, k[1]), d = Math.max(d, k[1])) : k.forEach(gez); ozellikler.forEach(f => gez(f.geometry.coordinates)); return [[a, b], [c, d]]; };

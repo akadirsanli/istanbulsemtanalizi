@@ -10,7 +10,7 @@ function tablo(el, kayit, kolon, { k = 'nufus', y = -1, ilce = true, sayfa = 60,
   el.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.k) { S.y = S.k === b.dataset.k ? -S.y : b.dataset.k === 'ad' ? 1 : -1; S.k = b.dataset.k; yaz(); $(`[data-k="${S.k}"]`, el)?.focus(); } else if ('daha' in b.dataset) { n += 200; yaz(); } };
   yaz();
 }
-const SETLER = { 'Demografi': ['nufus', 'yogunluk', 'buyume_19', 'buyume_yil', 'ortanca_yas', 'hane', 'universite', 'egitim', 'egitim_fark'], 'Deprem': ['nufus', 'd_agir_1000', 'd_can_1000', 'd_barinma_1000'], 'Ulaşım ve çevre': ['nufus', 'rayli_km', 'metrobus_km', 'durak_km2', 'yesil_kisi', 'yesil_alan'], 'Yaşam ve konut': ['nufus', 'endeks', 'canli_km2', 'gunluk_10bin', 'satis_m2', 'kira_m2', 'konut_kira_5y'] };
+const SETLER = { 'Demografi': ['nufus', 'yogunluk', 'buyume_10', 'buyume_19', 'buyume_yil', 'cocuk', 'ortanca_yas', 'hane', 'universite', 'egitim', 'egitim_fark'], 'Deprem': ['nufus', 'd_agir_1000', 'd_can_1000', 'd_barinma_1000'], 'Ulaşım ve çevre': ['nufus', 'rayli_km', 'metrobus_km', 'durak_km2', 'yesil_kisi', 'yesil_alan'], 'Yaşam ve konut': ['nufus', 'endeks', 'canli_km2', 'gunluk_10bin', 'satis_m2', 'kira_m2', 'konut_kira_5y'] };
 const TB = { duzey: 'mahalle', ilce: '', set: 'Demografi' };
 function tabloSayfa() {
   document.title = 'Tablo · İstanbul semt analizi';
