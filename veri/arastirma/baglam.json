@@ -1,0 +1,1415 @@
+{
+ "guncelleme": "2027-01-01",
+ "yontem": "Yalnızca web araması kullanıldı. Kaynak sayfalar ağ kısıtı nedeniyle doğrudan açılamadı; veriler arama aracının sayfa özetlerinden alındı. tarih=null olan kaynaklarda yayın tarihi görülemedi.",
+ "ilce": {
+  "Adalar": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Ali Ercan Akpolat",
+    "oy_pct": 55.49,
+    "src": "sec_ntv_adalar"
+   },
+   "degisim": []
+  },
+  "Arnavutköy": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Mustafa Candaroğlu",
+    "oy_pct": 41.94,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "Halkalı-Arnavutköy metro kesimi (M11) açıldı; Halkalı-İstanbul Havalimanı yolculuğu yaklaşık 30 dakikaya indi.",
+     "tarih": "2026-06-19",
+     "tur": "açıldı",
+     "src": "uab_m11"
+    }
+   ]
+  },
+  "Ataşehir": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Onursal Adıgüzel",
+    "oy_pct": 56.38,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "M12 Ümraniye-Ataşehir-Göztepe metro hattı açıldı; iki uç arası yaklaşık 21 dakika.",
+     "tarih": "2026-12-19",
+     "tur": "açıldı",
+     "src": "ht_m12"
+    }
+   ]
+  },
+  "Avcılar": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Utku Caner Çaykara",
+    "oy_pct": 53.43,
+    "src": "sec_ntv_avcilar"
+   },
+   "degisim": []
+  },
+  "Bağcılar": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Abdullah Özdemir",
+    "oy_pct": 55.42,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "M3 metro hattının Yıldıztepe istasyonu 8 Ekim 2025'te açıldı.",
+     "tarih": "2025-10-08",
+     "tur": "açıldı",
+     "src": "wiki_yildiztepe"
+    }
+   ]
+  },
+  "Bahçelievler": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Hakan Bahadır",
+    "oy_pct": 47.2,
+    "src": "sec_ntv_bahcelievler"
+   },
+   "degisim": [
+    {
+     "metin": "M3 metro hattının Bakırköy Sahil-Bağcılar Kirazlı kesimi açıldı.",
+     "tarih": "2024-03-10",
+     "tur": "açıldı",
+     "src": "hur_m3"
+    }
+   ]
+  },
+  "Bakırköy": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Ayşegül Özdemir Ovalıoğlu",
+    "oy_pct": 67.72,
+    "src": "sec_soz_bakirkoy"
+   },
+   "degisim": [
+    {
+     "metin": "M3 metro hattının Bakırköy Sahil-Bağcılar Kirazlı kesimi açıldı.",
+     "tarih": "2024-03-10",
+     "tur": "açıldı",
+     "src": "hur_m3"
+    }
+   ]
+  },
+  "Başakşehir": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Yasin Kartoğlu",
+    "oy_pct": 46.78,
+    "src": "sec_duvar_il"
+   },
+   "degisim": [
+    {
+     "metin": "Halkalı-Arnavutköy metro kesimi (M11) açıldı; Halkalı-İstanbul Havalimanı yolculuğu yaklaşık 30 dakikaya indi.",
+     "tarih": "2026-06-19",
+     "tur": "açıldı",
+     "src": "uab_m11"
+    },
+    {
+     "metin": "Nakkaş-Başakşehir otoyolunun yapımı sürüyor; açılış hedefi 2027.",
+     "tarih": null,
+     "tur": "yapımda",
+     "src": "karar_nakkas"
+    }
+   ]
+  },
+  "Bayrampaşa": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Hasan Mutlu",
+    "oy_pct": 46.67,
+    "src": "sec_duvar_il"
+   },
+   "degisim": [
+    {
+     "metin": "Eyüpsultan-Bayrampaşa tramvayı yapımda; İBB'nin hedefi 2028.",
+     "tarih": "2026-12",
+     "tur": "yapımda",
+     "src": "karar_m7"
+    }
+   ]
+  },
+  "Beşiktaş": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Rıza Akpolat",
+    "oy_pct": 64.12,
+    "src": "sec_hur_besiktas"
+   },
+   "degisim": [
+    {
+     "metin": "M7'nin Yıldız-Kabataş uzatması yapımda; İBB'nin hedefi 2028.",
+     "tarih": "2026-12",
+     "tur": "yapımda",
+     "src": "karar_m7"
+    }
+   ]
+  },
+  "Beykoz": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Alaattin Köseler",
+    "oy_pct": 45.87,
+    "src": "sec_ntv_il"
+   },
+   "degisim": []
+  },
+  "Beylikdüzü": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Mehmet Murat Çalık",
+    "oy_pct": 52.83,
+    "src": "sec_duvar_beylikduzu"
+   },
+   "degisim": []
+  },
+  "Beyoğlu": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "İnan Güney",
+    "oy_pct": 49.22,
+    "src": "sec_ntv_beyoglu"
+   },
+   "degisim": [
+    {
+     "metin": "M7'nin Yıldız-Kabataş uzatması yapımda; İBB'nin hedefi 2028.",
+     "tarih": "2026-12",
+     "tur": "yapımda",
+     "src": "karar_m7"
+    }
+   ]
+  },
+  "Büyükçekmece": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Hasan Akgün",
+    "oy_pct": 48.04,
+    "src": "sec_ntv_buyukcekmece"
+   },
+   "degisim": []
+  },
+  "Çatalca": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Erhan Güzel",
+    "oy_pct": 50.53,
+    "src": "sec_duvar_il"
+   },
+   "degisim": [
+    {
+     "metin": "Halkalı-Ispartakule-Çerkezköy hızlı tren hattının revize güzergâhı için acele kamulaştırma kararı alındı.",
+     "tarih": "2026-12",
+     "tur": "plan",
+     "src": "ntv_yht"
+    }
+   ]
+  },
+  "Çekmeköy": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Orhan Çerkez",
+    "oy_pct": 49.22,
+    "src": "sec_soz_cekmekoy"
+   },
+   "degisim": [
+    {
+     "metin": "M5 metro hattı Çekmeköy'den Samandıra'ya uzatıldı.",
+     "tarih": "2024-03-16",
+     "tur": "açıldı",
+     "src": "wiki_m5s"
+    }
+   ]
+  },
+  "Esenler": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Mehmet Tevfik Göksu",
+    "oy_pct": 50.46,
+    "src": "sec_ntv_esenler"
+   },
+   "degisim": []
+  },
+  "Esenyurt": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Ahmet Özer",
+    "oy_pct": 49.05,
+    "src": "sec_ntv_esenyurt"
+   },
+   "degisim": [
+    {
+     "metin": "İstanbul Üniversitesi'nin Esenyurt yerleşkesindeki yeni hastane açıldı.",
+     "tarih": "2026-10-17",
+     "tur": "açıldı",
+     "src": "iletim_cerrahi"
+    }
+   ]
+  },
+  "Eyüpsultan": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Mithat Bülent Özmen",
+    "oy_pct": 48.16,
+    "src": "sec_hur_eyupsultan"
+   },
+   "degisim": [
+    {
+     "metin": "Eyüpsultan-Bayrampaşa tramvayı yapımda; İBB'nin hedefi 2028.",
+     "tarih": "2026-12",
+     "tur": "yapımda",
+     "src": "karar_m7"
+    }
+   ]
+  },
+  "Fatih": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Mehmet Ergün Turan",
+    "oy_pct": 47.56,
+    "src": "sec_ntv_fatih"
+   },
+   "degisim": [
+    {
+     "metin": "İstanbul Üniversitesi'nin Çapa yerleşkesindeki yeni Dahiliye Hastanesi açıldı.",
+     "tarih": "2026-10-17",
+     "tur": "açıldı",
+     "src": "iletim_cerrahi"
+    }
+   ]
+  },
+  "Gaziosmanpaşa": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Hakan Bahçetepe",
+    "oy_pct": 40.45,
+    "src": "sec_ntv_gaziosmanpasa"
+   },
+   "degisim": [
+    {
+     "metin": "Yıldıztabya'daki Vadi Evleri kentsel dönüşüm projesinin ikinci etabında 431 konutun teslimi başladı.",
+     "tarih": "2026-12-09",
+     "tur": "açıldı",
+     "src": "sabah_gop"
+    }
+   ]
+  },
+  "Güngören": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Bünyamin Demir",
+    "oy_pct": 50.91,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "M3 metro hattının Bakırköy Sahil-Bağcılar Kirazlı kesimi açıldı.",
+     "tarih": "2024-03-10",
+     "tur": "açıldı",
+     "src": "hur_m3"
+    }
+   ]
+  },
+  "Kadıköy": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Mesut Kösedağı",
+    "oy_pct": 68.78,
+    "src": "sec_ntv_kadikoy"
+   },
+   "degisim": [
+    {
+     "metin": "M12 Ümraniye-Ataşehir-Göztepe metro hattı açıldı; iki uç arası yaklaşık 21 dakika.",
+     "tarih": "2026-12-19",
+     "tur": "açıldı",
+     "src": "ht_m12"
+    },
+    {
+     "metin": "Yeni Fikirtepe'de tamamlanan 11.729 bağımsız bölümün teslimi başladı.",
+     "tarih": "2026-05-18",
+     "tur": "açıldı",
+     "src": "mil_fikir"
+    }
+   ]
+  },
+  "Kağıthane": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Mevlüt Öztekin",
+    "oy_pct": 48.85,
+    "src": "sec_ntv_il"
+   },
+   "degisim": []
+  },
+  "Kartal": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Gökhan Yüksel",
+    "oy_pct": 54.77,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "Dünya Bankası destekli dönüşüm kredisine 41.107 bağımsız bölümle en çok ön başvuru yapılan ilçe.",
+     "tarih": null,
+     "tur": "sürüyor",
+     "src": "dunya_kd"
+    }
+   ]
+  },
+  "Küçükçekmece": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Kemal Çebi",
+    "oy_pct": 50.2,
+    "src": "sec_ntv_kucukcekmece"
+   },
+   "degisim": [
+    {
+     "metin": "Halkalı-Arnavutköy metro kesimi (M11) açıldı; Halkalı-İstanbul Havalimanı yolculuğu yaklaşık 30 dakikaya indi.",
+     "tarih": "2026-06-19",
+     "tur": "açıldı",
+     "src": "uab_m11"
+    }
+   ]
+  },
+  "Maltepe": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Esin Köymen",
+    "oy_pct": 59.06,
+    "src": "sec_ntv_il"
+   },
+   "degisim": []
+  },
+  "Pendik": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Ahmet Cin",
+    "oy_pct": 44.69,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "Pendik-Kaynarca-Fevzi Çakmak metrosu yapımda; İBB'nin açılış hedefi Mayıs 2027.",
+     "tarih": "2026-12",
+     "tur": "yapımda",
+     "src": "karar_m7"
+    }
+   ]
+  },
+  "Sancaktepe": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Alper Yeğin",
+    "oy_pct": 50.59,
+    "src": "sec_ntv_sancaktepe"
+   },
+   "degisim": [
+    {
+     "metin": "M5'in Sultanbeyli uzatmasıyla Sancaktepe Şehir Hastanesi istasyonu açıldı.",
+     "tarih": "2026-05-22",
+     "tur": "açıldı",
+     "src": "mi_m5"
+    },
+    {
+     "metin": "Sancaktepe Şehir Hastanesi'nin ana kompleksi yapım aşamasında; ilk etap için hedef 2027.",
+     "tarih": "2026-10-09",
+     "tur": "yapımda",
+     "src": "mg_sancaktepe"
+    }
+   ]
+  },
+  "Sarıyer": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Mustafa Oktay Aksu",
+    "oy_pct": 51.5,
+    "src": "sec_ntv_sariyer"
+   },
+   "degisim": [
+    {
+     "metin": "Sarıyer-Kilyos Tüneli'nde ilerleme yüzde 90; açılış hedefi 2027'nin ilk yarısı.",
+     "tarih": "2026-11-30",
+     "tur": "yapımda",
+     "src": "aa_kilyos"
+    }
+   ]
+  },
+  "Silivri": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Bora Balcıoğlu",
+    "oy_pct": 53.2,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "Halkalı-Ispartakule-Çerkezköy hızlı tren hattının revize güzergâhı için acele kamulaştırma kararı alındı.",
+     "tarih": "2026-12",
+     "tur": "plan",
+     "src": "ntv_yht"
+    }
+   ]
+  },
+  "Sultanbeyli": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Ali Tombaş",
+    "oy_pct": 42.25,
+    "src": "sec_soz_sultanbeyli"
+   },
+   "degisim": [
+    {
+     "metin": "İlçe ilk metrosuna kavuştu: M5'in Samandıra-Sultanbeyli etabı açıldı.",
+     "tarih": "2026-05-22",
+     "tur": "açıldı",
+     "src": "mi_m5"
+    }
+   ]
+  },
+  "Sultangazi": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Abdurrahman Dursun",
+    "oy_pct": 46.81,
+    "src": "sec_soz_sultangazi"
+   },
+   "degisim": []
+  },
+  "Şile": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Özgür Kabadayı",
+    "oy_pct": 51.88,
+    "src": "sec_soz_sile"
+   },
+   "degisim": []
+  },
+  "Şişli": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Resul Emrah Şahan",
+    "oy_pct": 66.59,
+    "src": "sec_hur_sisli"
+   },
+   "degisim": []
+  },
+  "Tuzla": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Eren Ali Bingöl",
+    "oy_pct": 50.92,
+    "src": "sec_ntv_tuzla"
+   },
+   "degisim": []
+  },
+  "Ümraniye": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "İsmet Yıldırım",
+    "oy_pct": 42.45,
+    "src": "sec_ntv_umraniye"
+   },
+   "degisim": [
+    {
+     "metin": "M12 Ümraniye-Ataşehir-Göztepe metro hattı açıldı; iki uç arası yaklaşık 21 dakika.",
+     "tarih": "2026-12-19",
+     "tur": "açıldı",
+     "src": "ht_m12"
+    }
+   ]
+  },
+  "Üsküdar": {
+   "secim2024": {
+    "parti": "CHP",
+    "baskan": "Sinem Dedetaş",
+    "oy_pct": 49.9,
+    "src": "sec_ntv_il"
+   },
+   "degisim": [
+    {
+     "metin": "Altunizade-Bosna Bulvarı metrosu (M14) yapımda; son açıklanan hedef Aralık 2027.",
+     "tarih": null,
+     "tur": "yapımda",
+     "src": "wiki_m14"
+    }
+   ]
+  },
+  "Zeytinburnu": {
+   "secim2024": {
+    "parti": "AK Parti",
+    "baskan": "Ömer Arısoy",
+    "oy_pct": 46.48,
+    "src": "sec_ntv_zeytinburnu"
+   },
+   "degisim": []
+  }
+ },
+ "ibb": {
+  "secim2024": {
+   "parti": "CHP",
+   "baskan": "Ekrem İmamoğlu",
+   "oy_pct": 51.14,
+   "src": "wiki_sec"
+  },
+  "baskan_guncel": {
+   "ad": "Nuri Aslan",
+   "parti": "CHP",
+   "sifat": "başkanvekili",
+   "durum": "Ekrem İmamoğlu Mart 2025'te tutuklandı ve görevden uzaklaştırıldı; Aralık 2026 sonunda İBB davasında tutukluluğunun devamına karar verildi. Yerine Nuri Aslan vekâlet ediyor.",
+   "tarih": "2025-03-26",
+   "son_teyit": "2026-12",
+   "src": [
+    "ntv_ibb",
+    "kisadalga_ibb"
+   ],
+   "parti_notu": "Aslan seçildiğinde CHP adayıydı; Aralık 2026 itibarıyla parti üyeliği doğrulanmadı."
+  }
+ },
+ "belediye_dagilimi": {
+  "secim2024": {
+   "AK Parti": 13,
+   "CHP": 26
+  },
+  "aralik2026": {
+   "AK Parti": 23,
+   "CHP": 5,
+   "YENİ Parti": 6,
+   "Bağımsız": 3,
+   "kayyum": 2
+  },
+  "src": [
+   "takvim_harita",
+   "sabah_cakir"
+  ]
+ },
+ "rayli": {
+  "acilan": [
+   {
+    "hat": "M3",
+    "kesim": "Yıldıztepe istasyonu (mevcut hatta gecikmeli açılan istasyon)",
+    "tarih": "2025-10-08",
+    "km": null,
+    "istasyon": 1,
+    "ilceler": [
+     "Bağcılar"
+    ],
+    "src": [
+     "wiki_yildiztepe"
+    ]
+   },
+   {
+    "hat": "M5",
+    "kesim": "Samandıra Merkez - Sultanbeyli",
+    "tarih": "2026-05-22",
+    "km": 4.4,
+    "istasyon": 4,
+    "istasyonlar": [
+     "Sancaktepe Şehir Hastanesi",
+     "Veysel Karani",
+     "Hasanpaşa",
+     "Sultanbeyli"
+    ],
+    "ilceler": [
+     "Sancaktepe",
+     "Sultanbeyli"
+    ],
+    "src": [
+     "mi_m5"
+    ]
+   },
+   {
+    "hat": "M11",
+    "kesim": "Halkalı - Arnavutköy",
+    "tarih": "2026-06-19",
+    "yolculu_isletme": "2026-06-20",
+    "km": 22,
+    "istasyon": 5,
+    "istasyonlar": [
+     "Halkalı",
+     "Halkalı Stadı",
+     "Olimpiyatköy",
+     "Kayaşehir",
+     "İbn Haldun Üniversitesi"
+    ],
+    "ilceler": [
+     "Küçükçekmece",
+     "Başakşehir",
+     "Arnavutköy"
+    ],
+    "not": "Gayrettepe-İstanbul Havalimanı-Halkalı hattının tamamı 69 km, 16 istasyon oldu. Kesim uzunluğu kaynaklarda 17,5 - 22 km arasında.",
+    "src": [
+     "uab_m11",
+     "aa_m11"
+    ]
+   },
+   {
+    "hat": "M12",
+    "kesim": "Ümraniye - Ataşehir - Göztepe",
+    "tarih": "2026-12-19",
+    "km": 13,
+    "istasyon": 9,
+    "ilceler": [
+     "Ümraniye",
+     "Ataşehir",
+     "Kadıköy"
+    ],
+    "not": "Hatta toplam 11 istasyon var; Atakent ve SBÜ Hastanesi istasyonlarının 2027'nin ilk yarısında açılacağı duyuruldu.",
+    "src": [
+     "ht_m12",
+     "mg_m12",
+     "mg_m12b"
+    ]
+   }
+  ],
+  "insaat": [
+   {
+    "hat": "M10",
+    "kesim": "Pendik - Kaynarca - Fevzi Çakmak",
+    "resmi_hedef": "Mayıs 2027",
+    "ilceler": [
+     "Pendik"
+    ],
+    "src": [
+     "karar_m7"
+    ],
+    "kurum": "İBB"
+   },
+   {
+    "hat": "M12",
+    "kesim": "Atakent ve SBÜ Hastanesi istasyonları",
+    "resmi_hedef": "2027 ilk yarı",
+    "ilceler": [
+     "Ümraniye"
+    ],
+    "src": [
+     "mg_m12b"
+    ],
+    "kurum": "İBB"
+   },
+   {
+    "hat": "M14",
+    "kesim": "Altunizade - Bosna Bulvarı (1. etap)",
+    "resmi_hedef": "Aralık 2027",
+    "ilceler": [
+     "Üsküdar"
+    ],
+    "src": [
+     "wiki_m14",
+     "karar_liste"
+    ],
+    "kurum": "Ulaştırma Bakanlığı",
+    "km": 4.5,
+    "istasyon": 4,
+    "celiski": "Karar listesinde Nisan 2027."
+   },
+   {
+    "hat": "M7",
+    "kesim": "Mahmutbey - Kanuni Sultan Süleyman Hastanesi (Esenyurt hattının 1. etabı)",
+    "resmi_hedef": "2028 sonu",
+    "ilceler": [
+     "Bağcılar",
+     "Küçükçekmece"
+    ],
+    "src": [
+     "karar_m7",
+     "cnbce_m7"
+    ],
+    "kurum": "İBB",
+    "ilerleme_pct": 61,
+    "not": "Esenyurt yönündeki 11,2 km'lik 2. etabın inşaatının Ocak 2027'de başlayacağı açıklandı; açılış yılı verilmedi. Eski hedef 2027 sonuydu. 1. etaptaki ilçe ataması hat adından yapıldı."
+   },
+   {
+    "hat": "M7",
+    "kesim": "Yıldız - Kabataş",
+    "resmi_hedef": "2028",
+    "ilceler": [
+     "Beşiktaş",
+     "Beyoğlu"
+    ],
+    "src": [
+     "karar_m7",
+     "karar_liste"
+    ],
+    "kurum": "İBB",
+    "celiski": "Karar'ın Ekim 2026 listesinde Aralık 2027."
+   },
+   {
+    "hat": "M1B",
+    "kesim": "Kirazlı - Halkalı",
+    "resmi_hedef": "Aralık 2028",
+    "ilceler": [
+     "Bağcılar",
+     "Küçükçekmece"
+    ],
+    "src": [
+     "karar_liste"
+    ],
+    "kurum": "İBB",
+    "celiski": "İBB'nin son açıklamasında tarih verilmedi."
+   },
+   {
+    "hat": "T7",
+    "kesim": "Eyüpsultan - Bayrampaşa tramvayı",
+    "resmi_hedef": "2028",
+    "ilceler": [
+     "Eyüpsultan",
+     "Bayrampaşa"
+    ],
+    "src": [
+     "karar_m7",
+     "karar_liste"
+    ],
+    "kurum": "İBB",
+    "celiski": "Karar'ın Ekim 2026 listesinde Aralık 2027."
+   },
+   {
+    "hat": "M13",
+    "kesim": "Emek - Yenidoğan",
+    "resmi_hedef": null,
+    "ilceler": null,
+    "src": [
+     "karar_liste"
+    ],
+    "not": "Açılış tarihi açıklanmadı."
+   }
+  ],
+  "ozet": {
+   "tum_rayli_km": 415.6,
+   "tum_rayli_tarih": "2026-12-19",
+   "tum_rayli_kaynak_sahibi": "İBB Başkanvekili Nuri Aslan, M12 açılışı",
+   "km_2019": 233.8,
+   "hedef_km": 471,
+   "tum_rayli_istasyon": null,
+   "metro_km": 278.0,
+   "metro_istasyon": 178,
+   "metro_hat": 12,
+   "metro_tarih": "2026-12",
+   "src": [
+    "tt_m12",
+    "wiki_metro",
+    "mi_isletme"
+   ],
+   "not": "415,6 km'nin Marmaray ve bakanlık hatlarını kapsayıp kapsamadığı haberlerde açıkça yazmıyor. 278 km / 178 istasyon yalnızca metro hatları içindir ve Vikipedi'den alınmıştır. Metro İstanbul'un tarihsiz sayfası kendi işlettiği hatlar için 245,75 km / 240 istasyon veriyor."
+  }
+ },
+ "deprem": {
+  "senaryo_ibb_krdae": {
+   "calisma": "İBB - Boğaziçi Üniversitesi KRDAE, 2019 (ilçe kitapçıkları Haziran 2020)",
+   "buyukluk": "Mw 7.5",
+   "bina_toplam": 1166330,
+   "hasar_pct": {
+    "hasarsiz": 57.5,
+    "hafif": 25.9,
+    "orta": 12.6,
+    "agir": 2.9,
+    "cok_agir": 1.2
+   },
+   "orta_ve_ustu_bina": 194392,
+   "agir_ve_cok_agir_bina_yaklasik": 48000,
+   "can_kaybi_gece": 14150,
+   "can_kaybi_gunduz": 12400,
+   "barinma_ihtiyaci_hane": 640000,
+   "enkaz_milyon_ton": 25,
+   "ilce_can_kaybi_gece": {
+    "Bahçelievler": 1633,
+    "Küçükçekmece": 1515,
+    "Fatih": 1484,
+    "Bağcılar": 1179,
+    "Bakırköy": 1046,
+    "Zeytinburnu": 668,
+    "Beylikdüzü": 527,
+    "Bayrampaşa": 520,
+    "Avcılar": 465,
+    "Ataşehir": 89,
+    "Adalar": 76
+   },
+   "src": [
+    "ibb_krdae",
+    "ibb_kitapcik",
+    "topo",
+    "t24_7_5",
+    "kd_ilce",
+    "ht_ilce"
+   ],
+   "not": "Rakamlar haberlerden ve ikincil kaynaktan alındı; İBB raporunun PDF'i açılamadı. Listede olmayan ilçeler için değer bulunamadı, sıfır demek değildir."
+  },
+  "deprem_2025_04_23": {
+   "buyukluk": "Mw 6.2",
+   "yer": "Silivri açıkları, Marmara Denizi",
+   "saat": "12:49",
+   "derinlik_km": 6.92,
+   "kiyiya_uzaklik_km": 23.16,
+   "artci_ilk_gun": 272,
+   "yarali": {
+    "istanbul_valilik_ilk_gun": 151,
+    "istanbul_son": 236,
+    "toplam_iller": 359
+   },
+   "az_hasarli_bagimsiz_bolum": 61000,
+   "src": [
+    "afad_rapor",
+    "agos_dep",
+    "wiki_dep",
+    "aa_61"
+   ],
+   "not": "Valiliğin 151 yaralısı panikle yüksekten atlayanlardır. 236 ve 359 Vikipedi derlemesidir. Hasar sayıları kaynaklar arasında uyuşmuyor."
+  },
+  "diger_depremler": [
+   {
+    "tarih": "2025-10-02",
+    "buyukluk": "5.0 (AFAD), 5.3 (Kandilli)",
+    "yer": "Marmaraereğlisi açıkları, İstanbul'da hissedildi",
+    "src": [
+     "cnn_ekim"
+    ]
+   },
+   {
+    "tarih": "2026-08",
+    "buyukluk": "3.2",
+    "yer": "Adalar açıkları",
+    "src": [
+     "hur_adalar32"
+    ]
+   }
+  ],
+  "deprem_2026_notu": "Aramalarda 2026'da İstanbul'da hasar yapan veya 4 ve üzeri bir deprem haberi bulunmadı; tarama tam değildir, AFAD kataloğundan doğrulanmalı.",
+  "yeni_tahmin_2026": {
+   "calisma": "Wyss, Nas, Speiser - Natural Hazards Research (Aralık 2026)",
+   "resmi": false,
+   "en_kotu_senaryo": "M7.2, 72 km'lik kırılma",
+   "can_kaybi_aralik": [
+    6800,
+    70000
+   ],
+   "can_kaybi_ortalama": 38400,
+   "yarali_aralik": [
+    25000,
+    220000
+   ],
+   "en_hafif_senaryo": "M6.8, 690-1.400 can kaybı",
+   "src": [
+    "sd_wyss",
+    "oks_wyss"
+   ],
+   "not": "Akademik çalışmadır, İBB veya AFAD tahmini değildir; farklı model kullandığı için 14.150 ile doğrudan karşılaştırılamaz. İBB/AFAD'ın 2026 tarihli yeni resmi kayıp tahmini bulunamadı."
+  },
+  "yapi_stoku": {
+   "toplam_bina_yaklasik": 1200000,
+   "oncesi_2000_yaklasik": 750000,
+   "agir_hasar_alabilir": 200000,
+   "src": [
+    "birgun_200"
+   ],
+   "not": "İBB yetkilisinin Aralık 2026 açıklaması; yuvarlak rakamlardır."
+  },
+  "kentsel_donusum": {
+   "kapsama_alinan": 1389000,
+   "tamamlanan": 1065376,
+   "suren": 324000,
+   "tarih": "2026-12",
+   "birim": "bağımsız bölüm, 2012'den beri",
+   "on_basvuru_ilce": {
+    "Kartal": 41107,
+    "Kadıköy": 23793,
+    "Küçükçekmece": 23766,
+    "Bakırköy": 20273,
+    "Bahçelievler": 19846
+   },
+   "src": [
+    "aa_kd",
+    "dunya_kd"
+   ],
+   "not": "yarisi_bizden_ilce: AA haberinin iki okumasında biri 'tamamlanan', diğeri 'dönüşüm sürecindeki' diyor; yayımdan önce haberden doğrulanmalı. on_basvuru_ilce: Dünya Bankası destekli krediye ön başvuru, tamamlanmış dönüşüm değildir. 39 ilçe için resmi tam tablo bulunamadı."
+  }
+ },
+ "suc_il_geneli": {
+  "metin": "Valiliğe göre mal varlığına karşı 9 önemli suç 2023'te 46.858 iken 2025'te 26.941 oldu.",
+  "sayi_2023": 46858,
+  "sayi_2025": 26941,
+  "resmi": true,
+  "src": [
+   "aa_vali"
+  ]
+ },
+ "sources": [
+  {
+   "id": "sec_ntv_il",
+   "title": "NTV - İstanbul yerel seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_duvar_il",
+   "title": "Gazete Duvar - İstanbul 31 Mart 2024 yerel seçim sonuçları",
+   "url": "https://www.gazeteduvar.com.tr/31-mart-2024-yerel-secimleri/istanbul-ili-yerel-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_adalar",
+   "title": "NTV - Adalar seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-adalar-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_avcilar",
+   "title": "NTV - Avcılar seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-avcilar-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_bahcelievler",
+   "title": "NTV - Bahçelievler seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-bahcelievler-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_buyukcekmece",
+   "title": "NTV - Büyükçekmece seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-buyukcekmece-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_esenyurt",
+   "title": "NTV - Esenyurt seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-esenyurt-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_esenler",
+   "title": "NTV - Esenler seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-esenler-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_fatih",
+   "title": "NTV - Fatih seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-fatih-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_gaziosmanpasa",
+   "title": "NTV - Gaziosmanpaşa seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-gaziosmanpasa-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_kadikoy",
+   "title": "NTV - Kadıköy seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-kadikoy-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_kucukcekmece",
+   "title": "NTV - Küçükçekmece seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-kucukcekmece-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_sancaktepe",
+   "title": "NTV - Sancaktepe seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-sancaktepe-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_sariyer",
+   "title": "NTV - Sarıyer seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-sariyer-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_tuzla",
+   "title": "NTV - Tuzla seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-tuzla-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_umraniye",
+   "title": "NTV - Ümraniye seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-umraniye-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_zeytinburnu",
+   "title": "NTV - Zeytinburnu seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-zeytinburnu-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_ntv_beyoglu",
+   "title": "NTV - Beyoğlu seçim sonuçları 2024",
+   "url": "https://secim.ntv.com.tr/istanbul-beyoglu-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_hur_besiktas",
+   "title": "Hürriyet - Beşiktaş seçim sonuçları 2024",
+   "url": "https://secim.hurriyet.com.tr/31-mart-2024-yerel-secimleri/istanbul-besiktas-ilcesi-yerel-secim-sonuclari/",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_hur_eyupsultan",
+   "title": "Hürriyet - Eyüpsultan seçim sonuçları 2024",
+   "url": "https://secim.hurriyet.com.tr/31-mart-2024-yerel-secimleri/istanbul-eyupsultan-ilcesi-yerel-secim-sonuclari/",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_hur_sisli",
+   "title": "Hürriyet - Şişli seçim sonuçları 2024",
+   "url": "https://secim.hurriyet.com.tr/31-mart-2024-yerel-secimleri/istanbul-sisli-ilcesi-yerel-secim-sonuclari/",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_soz_bakirkoy",
+   "title": "Sözcü - Bakırköy seçim sonuçları 2024",
+   "url": "https://secim.sozcu.com.tr/secim2024mart31/istanbul-bakirkoy-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_soz_cekmekoy",
+   "title": "Sözcü - Çekmeköy seçim sonuçları 2024",
+   "url": "https://secim.sozcu.com.tr/secim2024mart31/istanbul-cekmekoy-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_soz_sultanbeyli",
+   "title": "Sözcü - Sultanbeyli seçim sonuçları 2024",
+   "url": "https://secim.sozcu.com.tr/secim2024mart31/istanbul-sultanbeyli-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_soz_sultangazi",
+   "title": "Sözcü - Sultangazi seçim sonuçları 2024",
+   "url": "https://secim.sozcu.com.tr/secim2024mart31/istanbul-sultangazi-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_soz_sile",
+   "title": "Sözcü - Şile seçim sonuçları 2024",
+   "url": "https://secim.sozcu.com.tr/secim2024mart31/istanbul-sile-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sec_duvar_beylikduzu",
+   "title": "Gazete Duvar - Beylikdüzü seçim sonuçları 2024",
+   "url": "https://www.gazeteduvar.com.tr/31-mart-2024-yerel-secimleri/istanbul-beylikduzu-ilcesi-yerel-secim-sonuclari",
+   "tarih": "2024-03-31",
+   "tarih_kesin": true
+  },
+  {
+   "id": "mi_m5",
+   "title": "Metro İstanbul - M5 Samandıra Merkez-Sultanbeyli etabı hizmete açıldı",
+   "url": "https://www.metro.istanbul/haber/detay/m5-hattinin-samandira-merkez-sultanbeyli-etabi-hizmete-acildi-220526",
+   "tarih": "2026-05-22",
+   "tarih_kesin": true
+  },
+  {
+   "id": "uab_m11",
+   "title": "Ulaştırma Bakanlığı AYGM - Halkalı-Arnavutköy hattı hizmete açıldı",
+   "url": "https://aygm.uab.gov.tr/haberler/halkali-arnavutkoy-hatti-hizmete-acild",
+   "tarih": "2026-06",
+   "tarih_kesin": true
+  },
+  {
+   "id": "aa_m11",
+   "title": "AA - Halkalı-Arnavutköy Metro Hattı bir günde 10 binden fazla yolcuya hizmet verdi",
+   "url": "https://www.aa.com.tr/tr/ekonomi/halkali-arnavutkoy-metro-hatti-bir-gunde-10-binden-fazla-yolcuya-hizmet-verdi-/3973540",
+   "tarih": "2026-06",
+   "tarih_kesin": true
+  },
+  {
+   "id": "ht_m12",
+   "title": "Habertürk - M12 Ümraniye-Ataşehir-Göztepe hattı hizmete açıldı",
+   "url": "https://www.haberturk.com/gundem/m12-umraniye-atasehir-goztepe-metro-hatti-hizmete-acildi-3936268",
+   "tarih": "2026-12-19",
+   "tarih_kesin": true
+  },
+  {
+   "id": "mg_m12",
+   "title": "Milli Gazete - M12 hangi ilçelerden geçiyor, kaç kilometre, kaç istasyon",
+   "url": "https://www.milligazete.com.tr/umraniye-goztepe-metrosu-guzergahi-nasil-m12-hangi-ilcelerden-geciyor-kac-kilometre-kac-istasyon-var",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "mg_m12b",
+   "title": "Milli Gazete - M12: hangi istasyonlar 2027'de açılacak",
+   "url": "https://www.milligazete.com.tr/m12-metro-umraniye-atasehir-goztepe-duraklari-yolculuk-kac-dakika-hangi-istasyonlar-2027de-acilacak",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "tt_m12",
+   "title": "Türkiye Turizm - M12 hattı hizmete girdi (Nuri Aslan'ın açılış konuşması)",
+   "url": "https://www.turkiyeturizm.com/m12-umraniye-atasehir-goztepe-metro-hatti-hizmete-girdi-82392h.htm",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "wiki_yildiztepe",
+   "title": "Wikipedia - Yıldıztepe (Istanbul Metro), Metro İstanbul duyurusuna atıfla",
+   "url": "https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1ztepe_(Istanbul_Metro)",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "karar_m7",
+   "title": "Karar - Esenyurt metrosu: 9 bin 230 metrelik tünel kazısı tamamlandı",
+   "url": "https://www.karar.com/guncel-haberler/istanbulun-en-kalabalik-ilcesine-metro-geliyor-9-bin-230-metrelik-tunel-2093450",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "cnbce_m7",
+   "title": "CNBC-e - İlk etap 2028 sonunda açılıyor",
+   "url": "https://www.cnbce.com/haberler/istanbulun-yeni-metrosu-icin-tarih-belli-oldu-ilk-etap-2028-sonunda-aciliyor-h45086",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "karar_liste",
+   "title": "Karar - İstanbul'da hangi metro hatları açılacak",
+   "url": "https://www.karar.com/sehir-haberleri/istanbulda-hangi-metro-hatlari-acilacak-istanbul-yeni-yapilacak-metro-2079929",
+   "tarih": "2026-10",
+   "tarih_kesin": false
+  },
+  {
+   "id": "wiki_m14",
+   "title": "Wikipedia - M14 (Istanbul Metro)",
+   "url": "https://en.wikipedia.org/wiki/M14_(Istanbul_Metro)",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "wiki_metro",
+   "title": "Vikipedi - İstanbul Metrosu",
+   "url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Metrosu",
+   "tarih": "2026-12",
+   "tarih_kesin": true
+  },
+  {
+   "id": "mi_isletme",
+   "title": "Metro İstanbul - İşletme Hizmetleri (güncelleme tarihi belirsiz)",
+   "url": "https://www.metro.istanbul/icerik/i%C5%9Fletmehizmetleri",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "hur_m3",
+   "title": "Hürriyet - Bakırköy-Kirazlı metro hattı hizmete açıldı",
+   "url": "https://www.hurriyet.com.tr/gundem/bakirkoy-kirazli-metro-hatti-hizmete-acildi-sira-arnavutkoy-havalimaninda-bakan-uraloglu-bakanligimiz-yatirimlari-olmasa-sadece-istanbul-degil-tum-turkiye-felc-olurdu-42421227",
+   "tarih": "2024-03-10",
+   "tarih_kesin": true
+  },
+  {
+   "id": "wiki_m5s",
+   "title": "Wikipedia - Sancaktepe (Istanbul Metro)",
+   "url": "https://en.wikipedia.org/wiki/Sancaktepe_(Istanbul_Metro)",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "aa_kd",
+   "title": "AA - İstanbul'da dönüşümü tamamlanan bağımsız bölüm sayısı 1 milyonu aştı",
+   "url": "https://www.aa.com.tr/tr/gundem/istanbulda-donusumu-tamamlanan-bagimsiz-bolum-sayisi-1-milyonu-asti/4173024",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "iletim_cerrahi",
+   "title": "İstanbul Üniversitesi İletim - Sağlık yatırımları töreni",
+   "url": "https://iletim.istanbul.edu.tr/index.php/2026/10/17/cumhurbaskani-erdoganin-katilimiyla-saglik-yatirimlari-toreni/",
+   "tarih": "2026-10-17",
+   "tarih_kesin": true
+  },
+  {
+   "id": "aa_kilyos",
+   "title": "AA - Sarıyer-Kilyos Tüneli'nin 2027'nin ilk yarısında açılması hedefleniyor",
+   "url": "https://www.aa.com.tr/tr/ekonomi/sariyer-kilyos-tunelinin-2027nin-ilk-yarisinda-hizmete-acilmasi-hedefleniyor/4142605",
+   "tarih": "2026-11-30",
+   "tarih_kesin": true
+  },
+  {
+   "id": "mil_fikir",
+   "title": "Milliyet - Yeni Fikirtepe'de teslimatlar başladı",
+   "url": "https://www.milliyet.com.tr/gundem/yeni-fikirtepede-teslimatlar-basladi-bakan-kurum-kangrene-donmustu-yillardir-cozulemeyeni-cozduk-7590087",
+   "tarih": "2026-05-18",
+   "tarih_kesin": true
+  },
+  {
+   "id": "sabah_gop",
+   "title": "Sabah - Gaziosmanpaşa'da 431 konutun anahtar teslimi başladı",
+   "url": "https://www.sabah.com.tr/gundem/2026/12/10/gaziosmanpasada-431-konutun-anahtar-teslimi-basladi",
+   "tarih": "2026-12-10",
+   "tarih_kesin": true
+  },
+  {
+   "id": "ntv_yht",
+   "title": "NTV - Yeni yüksek hızlı tren hattı güzergâhında acele kamulaştırma kararı",
+   "url": "https://www.ntv.com.tr/ntvpara/istanbulda-yeni-yuksek-hizli-tren-hatti-guzergahinda-acele-kamulastirma-karari-1754016",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "dunya_kd",
+   "title": "Dünya - İstanbul'da kentsel dönüşüm için 284 bin konut ve iş yeri için başvuru",
+   "url": "https://www.dunya.com/gundem/istanbulda-kentsel-donusum-icin-buyuk-ilgi-284-bin-konut-ve-is-yeri-icin-basvuru-haberi-842022",
+   "tarih": "2026",
+   "tarih_kesin": false
+  },
+  {
+   "id": "mg_sancaktepe",
+   "title": "Milli Gazete - Sancaktepe Şehir Hastanesi 2027'de açılacak mı",
+   "url": "https://www.milligazete.com.tr/sancaktepe-sehir-hastanesi-2027de-acilacak-mi-ilk-etap-ne-zaman-bitecek-kac-yatak-kapasitesi-var-hangi-bolumler-olac",
+   "tarih": "2026-10-09",
+   "tarih_kesin": true
+  },
+  {
+   "id": "karar_nakkas",
+   "title": "Karar - Nakkaş-Başakşehir Otoyolu ne zaman açılacak",
+   "url": "https://www.karar.com/sehir-haberleri/nakkas-basaksehir-otoyolu-ne-zaman-acilacak-nakkas-basaksehir-otoyolu-2077974",
+   "tarih": "2026",
+   "tarih_kesin": false
+  },
+  {
+   "id": "afad_rapor",
+   "title": "AFAD - 23 Nisan 2025 Silivri açıkları Mw 6.2 raporu",
+   "url": "https://deprem.afad.gov.tr/assets/pdf/marmara-denizi-depremi.pdf",
+   "tarih": "2025-04",
+   "tarih_kesin": true
+  },
+  {
+   "id": "agos_dep",
+   "title": "Agos - Silivri açıklarında 6,2: 378 binada hasar ihbarı",
+   "url": "https://www.agos.com.tr/tr/haber/silivri-aciklarinda-6-2-buyuklugunde-deprem-378-binada-hasar-var-32442",
+   "tarih": "2025-04",
+   "tarih_kesin": true
+  },
+  {
+   "id": "wiki_dep",
+   "title": "Vikipedi - 2025 İstanbul depremi",
+   "url": "https://tr.wikipedia.org/wiki/2025_%C4%B0stanbul_depremi",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "aa_61",
+   "title": "AA - Bakan Kurum: 61 bin bağımsız bölümün az hasarlı olduğunu tespit ettik",
+   "url": "https://www.aa.com.tr/tr/gundem/bakan-kurum-istanbuldaki-depremin-ardindan-61-bin-bagimsiz-bolumun-az-hasarli-oldugunu-tespit-ettik/3560874",
+   "tarih": "2025-05",
+   "tarih_kesin": false
+  },
+  {
+   "id": "ibb_krdae",
+   "title": "İBB - Olası Deprem Kayıp Tahminlerinin Güncellenmesi projesi",
+   "url": "https://depremzemin.ibb.istanbul/tr/istanbul-ili-olasi-deprem-kayip-tahminlerinin-guncellenmesi-projesi",
+   "tarih": "2019",
+   "tarih_kesin": true
+  },
+  {
+   "id": "ibb_kitapcik",
+   "title": "İBB - Olası deprem kayıp tahminleri ilçe kitapçıkları",
+   "url": "https://depremzemin.ibb.istanbul/tr/olasi-deprem-kayip-tahminleri-ilce-kitapciklari",
+   "tarih": "2020-06",
+   "tarih_kesin": true
+  },
+  {
+   "id": "topo",
+   "title": "Topografya - Olası İstanbul depremi: en riskli ilçeler ve tahminler (ikincil kaynak)",
+   "url": "https://topografya.com.tr/olasi-istanbul-depreminde-en-riskli-bolgeler-listesi/",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "t24_7_5",
+   "title": "T24 - İBB ve Boğaziçi: 7,5'lik depremde 14 bin can kaybı tahmini",
+   "url": "https://t24.com.tr/haber/ibb-ve-bogazici-universitesi-deprem-protokolu-istanbul-da-7-5-buyuklugundeki-bir-depremde-14-bin-can-kaybinin-meydana-gelebilecegi-tahmin-ediliyor,912629",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "kd_ilce",
+   "title": "Kısa Dalga - 7,5 senaryosunda ilçe ilçe can kaybı",
+   "url": "https://kisadalga.net/haber/gundem/ibb-raporu-depremle-sarsilan-istanbulda-mahalle-mahalle-risk-haritasi-125182",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "ht_ilce",
+   "title": "Habertürk - İstanbul ilçe ilçe deprem riski",
+   "url": "https://www.haberturk.com/istanbul-ilce-ilce-deprem-risk-raporu-ibb-olasi-istanbul-depremi-senaryosunu-yayinladi-istanbul-da-7-5-buyuklugunde-deprem-olursa-can-kaybi-ve-yikilan-bina-sayilari-boyle-olacak-3565304",
+   "tarih": null,
+   "tarih_kesin": false
+  },
+  {
+   "id": "sd_wyss",
+   "title": "Natural Hazards Research - Casualties expected due to future earthquakes in the Marmara Sea",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666592126001277",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "oks_wyss",
+   "title": "Gazete Oksijen - Büyük İstanbul depremi yeniden modellendi",
+   "url": "https://gazeteoksijen.com/turkiye/buyuk-istanbul-depremi-yeniden-modellendi-kotu-senaryo-70-bin-can-kaybi-220-bin-yarali-298788",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "birgun_200",
+   "title": "BirGün - 200 bin bina risk altında",
+   "url": "https://www.birgun.net/haber/200-bin-bina-risk-altinda-754552",
+   "tarih": "2026-12",
+   "tarih_kesin": false
+  },
+  {
+   "id": "cnn_ekim",
+   "title": "CNN Türk - Marmara Denizi'nde 5 büyüklüğünde deprem",
+   "url": "https://www.cnnturk.com/turkiye/son-dakika-istanbulda-hissedilen-deprem-2342621",
+   "tarih": "2025-10-02",
+   "tarih_kesin": true
+  },
+  {
+   "id": "hur_adalar32",
+   "title": "Hürriyet - 20 Ağustos 2026 son depremler",
+   "url": "https://www.hurriyet.com.tr/gundem/istanbul-hissedilen-deprem-43279195",
+   "tarih": "2026-08-20",
+   "tarih_kesin": true
+  }
+ ]
+}
